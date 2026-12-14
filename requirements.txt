@@ -1,0 +1,8 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+torch>=2.1
+transformers>=4.40
+rembg>=2.0.59
+onnxruntime>=1.17
+simple-lama-inpainting>=0.1.2
